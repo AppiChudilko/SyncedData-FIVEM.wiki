@@ -1,5 +1,3 @@
-## Client Side
-
 ### Data.Set()
 
 Params
