@@ -21,3 +21,10 @@ var name = await Client.Sync.Data.Get(1, "name"); //Result: Test Name
 var isActive = await Client.Sync.Data.Get(1, "isActive"); //Result: true
 var count = await Client.Sync.Data.Get(1, "count"); //Result: 100000
 ```
+
+**Server**
+```csharp
+var name = Server.Sync.Data.Get(1, "name"); //Result: Test Name
+var isActive = Server.Sync.Data.Get(1, "isActive"); //Result: true
+var count = Server.Sync.Data.Get(1, "count"); //Result: 100000
+```
