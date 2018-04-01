@@ -1,1 +1,5 @@
-Welcome to the SyncedData-FIVEM wiki!
+## Welcome to the SyncedData-FIVEM wiki!
+
+Server Side
+Client Side
+Addition
