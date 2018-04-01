@@ -1,5 +1,3 @@
-Welcome to the SyncedData-FIVEM wiki!
-
 ## Client Side
 
 ### Data.Set()
