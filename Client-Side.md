@@ -46,7 +46,8 @@ Params
 bool hasName = await Client.Sync.Data.Has(GetPlayerServerId(PlayerId()), "name");
 ```
 
-##Work only client side (It is not sync data)
+
+## Work only client side (It is not sync data)
 
 ### Data.SetLocally()
 
